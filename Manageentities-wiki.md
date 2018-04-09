@@ -1,5 +1,3 @@
-# Wiki - Plugin Manageentities
-
 ## Description
 
 Le module Manageentities de GLPI permet de gérer les entités comme des clients. 
