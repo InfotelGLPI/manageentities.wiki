@@ -17,7 +17,7 @@ Pour une entité donnée, vous définissez :
 * Puis vous pouvez associer des périodes de contrat avec un nombre de jours et un type d'intervention (si vous utilisez la tarification)
 * Une fois ceci fait, vous pourrez créer des rapports d'intervention et ainsi avoir le décompte du contrat utilisé.
 
-h2. Configuration
+## Configuration
 
 Dans la configuration du plugin, vous choisissez:
 * si vous souhaitez sauvegarder les rapports (Compte-Rendu d'Intervention) dans glpi
